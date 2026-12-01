@@ -31,6 +31,55 @@ A living record of work performed on the Knowledge vault. All AI agents and team
 
 ## Recent Activity
 
+
+**2026-12-01 — Consolidated CarMax Dealership folder into CarMax Leadership hub**
+- Actor: Codewhale
+- Files: CarMax Leadership/index.md
+- Summary: Consolidated CarMax Dealership folder into CarMax Leadership hub
+- Notes: Per Gustavo's request: moved the 3 Role Guide Assessment originals (PDF, annotated PDF, DOCX) into CarMax Leadership, deleted the CarMax Dealership folder + its index, and linked the originals from the hub index under Performance & Evaluations.
+
+
+**2026-11-25 — Installed carmax-leadership-competencies skill pack into vault .skills**
+- Actor: Codewhale
+- Files: .skills/carmax-leadership-competencies/SKILL.md, .skills/carmax-leadership-competencies/references/analysis-and-decision-making.md, .skills/carmax-leadership-competencies/references/communication.md
+- Summary: Installed carmax-leadership-competencies skill pack into vault .skills
+- Notes: Moved from D:\Downloads at Gustavo's request. Covers his two Harver opportunity areas (Analysis & Decision Making, Communication). Identical copy already existed in the stale .gemini vault (.agents/skills).
+
+
+**2026-11-25 — Filed Peer Training and Self-Evaluation Summary PDF into Reference Materials/Personal**
+- Actor: Codewhale
+- Files: Reference Materials/Personal/Peer Training and Self-Evaluation Summary.pdf
+- Summary: Filed Peer Training and Self-Evaluation Summary PDF into Reference Materials/Personal
+- Notes: Moved from D:\Downloads at Gustavo's request. A 35KB .md thread/rendering of the same topic already exists in Training/ (left in place). PDF is the original document.
+
+
+**2026-11-25 — Removed duplicate Copy To Matt PDFs from CarMax Dealership (byte-identical copies kept in Reference Materials/Assessments)**
+- Actor: Codewhale
+- Files: CarMax Dealership/index.md
+- Summary: Removed duplicate Copy To Matt PDFs from CarMax Dealership (byte-identical copies kept in Reference Materials/Assessments)
+- Notes: Per Gustavo's choice (option 1). SHA-256 confirmed identical to Assessments copies before deletion. CarMax Dealership now holds 3 unique files.
+
+
+**2026-11-25 — Filed Logical Reasoning Test 1 (JobAssessmentHelp) PDFs into Reference Materials/Assessments**
+- Actor: Codewhale
+- Files: Reference Materials/Assessments/Logical Reasoning - Test 1 - JobAssessmentHelp.pdf, Reference Materials/Assessments/Logical Reasoning - Test 1 - JobAssessmentHelp (1).pdf
+- Summary: Filed Logical Reasoning Test 1 (JobAssessmentHelp) PDFs into Reference Materials/Assessments
+- Notes: Moved from D:\Downloads at Gustavo's request. Files were not already in the vault (only the Logical-Reasoning-Tests-Study-Guide.pdf was). The two files have different SHA-256 hashes, so both were kept.
+
+
+**2026-11-25 — Filed Role Guide Assessment (Lead.IC2 2026) documents into new CarMax Dealership folder**
+- Actor: Codewhale
+- Files: CarMax Dealership/index.md, CarMax Dealership/Role_Guide_Assessment_Tool_Lead.IC2 2026.pdf, CarMax Dealership/Role_Guide_Assessment_Tool_Lead.IC2 2026.docx, CarMax Dealership/Role_Guide_Assessment_Tool_Lead.IC2 2026 Copy To Matt.pdf
+- Summary: Filed Role Guide Assessment (Lead.IC2 2026) documents into new CarMax Dealership folder
+- Notes: Moved from D:\Downloads at Gustavo's request. New top-level folder created. Git push not performed (pending user authorization).
+
+
+**2026-11-25 — Refreshed IDP Tracker into MDP era**
+- Actor: Codewhale
+- Files: CarMax Leadership/IDP Tracker.md
+- Summary: Refreshed IDP Tracker into MDP era
+- Notes: MDP status (Section 1/6), section dashboard, 90-day actions; local working copy only, no GitHub push
+
 **2026-07-23 — Pushed Loading & Unloading Job Aid and cleaned up assessment PDFs**
 - Actor: Antigravity
 - Files: Training/Training - Job Aid - Loading & Unloading.md, Reference Materials/Assessments/*, PROJECT_MEMORY.md

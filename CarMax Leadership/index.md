@@ -1,4 +1,4 @@
-# CarMax Leadership
+﻿# CarMax Leadership
 
 > Vocabulary Guide: [[CarMax Vocabulary & Philosophy.md]]
 > Last curated: 2026-07-03
@@ -21,6 +21,7 @@
 
 - **Role Guide Assessment IC2 2026** — Quarterly competency mapping: Values, Developing Talent, Planning & Execution, Working Through Others, Influence, Leadership Style.  
   [[CarMax Role_Guide_Assessment_Tool_Lead.IC2 2026]]
+- **Role Guide Assessment originals (Lead.IC2 2026)** — PDF, annotated copy, and DOCX form. [[Role_Guide_Assessment_Tool_Lead.IC2 2026.pdf]] · [[Role_Guide_Assessment_Tool_Lead.IC2 2026 (1).pdf]] · [[Role_Guide_Assessment_Tool_Lead.IC2 2026.docx]]
 
 - **Department Self-Evaluation (Aug 2024)** — Fleet restructuring transition from Rollback to Home Delivery.  
   [[CarMax Department Specific Self Evaluation for August 2024]]
