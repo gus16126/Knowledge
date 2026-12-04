@@ -14,7 +14,7 @@ To support our Associates' safety, we have 15 rules to follow each time a Driver
 
     2. Whenever possible, secure loads from ground level or the lowest accessible point to avoid climbing on equipment.
 
-    3. Always measure height at the highest point using the height stick.
+    3. Always measure the height of every load, even if only one vehicle is loaded, and take the measurement at the highest point using the height stick.
 
     4. Decks must always be pinned when they are in use.
 
